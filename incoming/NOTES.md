@@ -1,5 +1,5 @@
-- Shabbat screen: when Shabbat starts and ends in your family city, with the times there and your local time ("Shabbat in Jerusalem: 3:55 PM – 5:14 PM (8:55 AM – 10:14 AM your time)"). Needs the updated portal (Worker).
-- 7.5" with the Leilui Nishmat line: the zmanim no longer run into the QR code, and the column line stops above the week strip.
-- 7.5": in weeks without holidays, the week strip (day and Hebrew date) is centered vertically.
-- 7.5": the zmanim heading no longer gets cut off with long city names (the city is left out when there is no room).
-- Leilui Nishmat line: the small candle no longer touches the double rule above it (4.2" and 7.5").
+- Chanukah: tonight's candle count and lighting time on the note line ("Chanukah · 4 candles tonight · 5:47 PM"), on both displays.
+- 7.5": Sunday to Thursday during Chanukah, a row of candles with tonight's lit and the brachot (transliterated in the display's language) in place of the quote.
+- 4.2": Sunday to Thursday during Chanukah, a row of candles with tonight's count and lighting time in place of the quote.
+- Erev Yom Tov / second night of Yom Tov on a weekday: the candle-lighting time on the note line.
+- Saturday night after Havdalah: the Chanukah count follows tonight's candles.
