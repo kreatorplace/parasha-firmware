@@ -1,5 +1,3 @@
-- Chanukah: tonight's candle count and lighting time on the note line ("Chanukah · 4 candles tonight · 5:47 PM"), on both displays.
-- 7.5": Sunday to Thursday during Chanukah, a row of candles with tonight's lit and the brachot (transliterated in the display's language) in place of the quote.
-- 4.2": Sunday to Thursday during Chanukah, a row of candles with tonight's count and lighting time in place of the quote.
-- Erev Yom Tov / second night of Yom Tov on a weekday: the candle-lighting time on the note line.
-- Saturday night after Havdalah: the Chanukah count follows tonight's candles.
+- Chanukah candles follow the clock: until lighting time, last night's candles are lit and tonight's new candle stands in place without a flame; at lighting time it lights up. The nights still to come are drawn grey.
+- The shamash is lit only when candles are lit (not before the first night).
+- The display refreshes at Chanukah lighting time, so tonight's candle lights up on time.
