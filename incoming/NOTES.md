@@ -1,3 +1,3 @@
-- Chanukah candles follow the clock: until lighting time, last night's candles are lit and tonight's new candle stands in place without a flame; at lighting time it lights up. The nights still to come are drawn grey.
-- The shamash is lit only when candles are lit (not before the first night).
-- The display refreshes at Chanukah lighting time, so tonight's candle lights up on time.
+- Public fasts (10 Tevet, Gedaliah, Esther, 17 Tammuz, Tisha B'Av): from 3 days before, the quote area shows the fast's name and day with when it begins and ends; on the fast day it shows "TODAY" until 30 minutes after the fast ends. On Friday and Shabbat the note line names the coming fast.
+- The fast notice now looks ahead into next week, so a Sunday fast is announced on Thursday and Friday.
+- On the fast day the note line shows the fast's hours.
